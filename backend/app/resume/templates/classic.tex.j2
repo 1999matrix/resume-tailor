@@ -1,0 +1,21 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\begin{document}
+
+{\LARGE {{ name }}}\par\vspace{0.25em}
+{% if headline %}{\large {{ headline }}\par\vspace{0.5em}{% endif %}
+{% if contact_line %}{{ contact_line }}\par\vspace{0.5em}{% endif %}
+{% if summary %}{{ summary }}\par\vspace{0.75em}{% endif %}
+
+{% for section in sections %}
+{{ section.heading_line }}
+{{ section.body }}
+
+{% endfor %}
+\end{document}
